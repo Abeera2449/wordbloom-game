@@ -1,23 +1,31 @@
 # WordBloom — Word Search Game
 
-A responsive, browser-based word search puzzle with 100 selectable levels, categories, timer, hints, sound effects, daily challenge, local leaderboard, and local save progress.
+Responsive purple-and-white word search game with 100 sequential levels.
+
+## Player introduction
+On first visit, each browser asks the player for a display name and an optional short introduction. The name appears in the game header and the introduction appears in the welcome message. Click the name chip to edit the profile later.
+
+The player profile and game progress are saved in that browser's LocalStorage. No account or password is required. This is a local profile, not a secure account system, and profiles/progress do not sync across devices.
+
+## Features
+- 100 sequential levels with level unlocking
+- Difficulty-based countdown timer
+- Trophy, confetti and victory sound at level completion
+- Retry screen when time runs out
+- Challenging target words and hidden decoy words
+- Eight word directions, hints and sound effects
+- Daily challenge, score, local leaderboard and saved progress
+- Responsive desktop and mobile layout
 
 ## Run locally
-1. Extract the ZIP.
-2. Open `index.html` in Chrome, Edge, Firefox, or Safari.
-3. No Python installation, server, or build step is required.
+Extract the ZIP and open `index.html` in a browser. No Python or server is required.
 
-## Publish free with GitHub Pages
-1. Sign in to GitHub and create a new **public** repository, for example `wordbloom-game`.
+## Publish on GitHub Pages
+1. Create a public GitHub repository named `wordbloom-game`.
 2. Upload `index.html` and `README.md` to the repository root.
 3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Choose branch **main** and folder **/(root)**, then click **Save**.
-6. Wait for GitHub Pages to publish. Your link will look like:
-   `https://YOUR-USERNAME.github.io/wordbloom-game/`
+4. Choose **Deploy from a branch**, branch `main`, folder `/(root)`, then Save.
+5. Your public URL will be `https://YOUR-USERNAME.github.io/wordbloom-game/`.
 
-## Important notes
-- Progress, scores, and leaderboard are stored in the visitor's browser using LocalStorage. They do not sync between devices or users.
-- The leaderboard is local to each browser, not a global online leaderboard.
-- Daily challenge uses the current date to select a challenge.
-- GitHub Pages hosts the game as a static website. This version uses HTML/CSS/JavaScript; Python is not needed to host it.
+## Important
+Progress, profile and leaderboard are stored locally in each browser. A global account system or shared online leaderboard would require a backend/database.
